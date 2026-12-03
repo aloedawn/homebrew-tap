@@ -1,6 +1,6 @@
 cask "surflyrics" do
-  version "1.2.1"
-  sha256 "01e2cb3b0fe921642d89230efb6a5f03bdf8abdbd9adf412cc706824f9387318"
+  version "1.2.2"
+  sha256 "7b8c31b78721a39df9699d48628f4da319a7c50c0f27fe5bd43ffdd782d9a504"
 
   url "https://github.com/aloedawn/SurfLyrics/releases/download/v#{version}/SurfLyrics-#{version}-macOS-arm64.dmg"
   name "SurfLyrics"
